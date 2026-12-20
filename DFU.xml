@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Interchanges id="2033813261627" from="FORLFW" to="BBIA">
+    <MessageSet id="104227" icid="2033813261627" date="08/10/2026 10:42:27">
+        <Destinataire user="BBIA" tiersProf="BBIA"/>
+        <Emetteur user="FORLFW" tiersProf="FORLFW"/>
+        <Messages>
+            <Notification id="DFU00053627" type="BFUEMI" action="CREATE" statut="E" ref="5710002">
+                <bfu sic="DFU00053627" ref="5710002" type="BL" statut="E" horo-statut="08/10/2026 10:41" ref-bl="5710002" id-bl="DOC00139894(APD)" atp="ATP00003757" nav="MAERSK IYO" total-ht="5673620" total-tva="1800" total-ttc="5675420" total-du="5675420" total-differe="0" total-regle="0" degroupage="N" horo-depart="07/10/2026 04:00" prov-dest="IN~NSA" prov-dest-lib="JAWAHARLAL NEHRU" version="0" bdd="TG~TG121" bdd-lib="BDD LOME PORT" decl-ref-dos="1519" decl-ref-liq="L61995" decl-horo-liq="05/10/2026 16:40">
+                    
+                    <!-- Facture 1 : TOGO TERMINAL (Montant à 0) -->
+                    <facture action="ADD" sic="FCT00305494" sic-bfu="DFU00053627" ver="0" statut="R" horo-emission="08/10/2026 10:25" horo-statut="08/10/2026 10:26" montant-ht="0" montant-tva="0" montant-ttc="0" montant-regle="0" montant-du="0" devise="XOF" devise-lib="FRANC CFA" auteur-commentaires="TOGO TERMINAL UTILISATEUR" commentaires="DEJA REGLE : EMISSION A ZERO" emetteur="LFWTERM" emetteur-lib="TOGO TERMINAL" payeur="199406" payeur-lib="TRANSITAIRE TOGOLAIS" banque="LFWTERM" banque-lib="TOGO TERMINAL" type-paiement="IMM">
+                        <tiers-facture role="E" code="LFWTERM" libelle-court="TOGO TERMINAL" libelle-long="TOGO TERMINAL"/>
+                        <tiers-facture role="D" code="199406" libelle-court="TRANSITAIRE TG" libelle-long="TRANSITAIRE TOGOLAIS" ifu="TG2011171101"/>
+                        <tiers-facture role="F" ifu="TG1002064296" party-name-and-address="SOMATCHO AMENYOVO KOMLAN Région : MARITIME-Préfecture : Golfe"/>
+                    </facture>
+                    
+                    <!-- Facture 2 : PORT AUTONOME DE LOME (En attente) -->
+                    <facture action="ADD" sic="FCT00305495" sic-bfu="DFU00053627" ver="0" statut="E" horo-emission="08/10/2026 10:41" horo-statut="08/10/2026 10:41" montant-ht="70000" montant-tva="0" montant-ttc="70000" montant-regle="0" montant-du="70000" devise="XOF" devise-lib="FRANC CFA" auteur-commentaires="PORT AUTONOME DE LOME UTILISATEUR" commentaires="GENEREE PAR DAD00001577" emetteur="PAL" emetteur-lib="PORT DE LOME" payeur="199406" payeur-lib="TRANSITAIRE TOGOLAIS" type-paiement="IMM">
+                        <ligne-facture sic="LBF00161160" montant-ht="70000" montant-ttc="70000" taux-tva="0" type="GEN" type-lib="FACTURE DFU" quantite="1"/>
+                        <tiers-facture role="E" code="PAL" libelle-court="PAL" libelle-long="PORT DE LOME"/>
+                        <tiers-facture role="D" code="199406" libelle-court="TRANSITAIRE TG" libelle-long="TRANSITAIRE TOGOLAIS" ifu="TG2011171101"/>
+                    </facture>
+                    
+                    <!-- Facture 3 : SEGUCE TOGO (Avec TVA) -->
+                    <facture action="ADD" sic="FCT00305724" sic-bfu="DFU00053627" ref="SEGUCE/05724/53627/5710002" ver="0" statut="E" horo-emission="06/10/2026 10:31" horo-statut="06/10/2026 10:31" montant-ht="10000" montant-tva="1800" montant-ttc="11800" montant-regle="0" montant-du="11800" devise="XOF" devise-lib="FRANC CFA" auteur-commentaires="INTERFACE SYDONIA UTILISATEUR" commentaires="EMISSION AUTO" emetteur="SEGUCE" emetteur-lib="SEGUCE" payeur="199406" payeur-lib="TRANSITAIRE TOGOLAIS" type-paiement="IMM">
+                        <ligne-facture sic="LBF00160890" montant-ht="10000.0" montant-ttc="11800.0" taux-tva="0.18" montant-tva="1800.0" type="EQT" type-lib="GUICHET UNIQUE - CONTENEURS" montant-unitaire="10000" quantite="1"/>
+                        <tiers-facture role="E" code="SEGUCE" libelle-court="SEGUCE" libelle-long="SEGUCE"/>
+                        <tiers-facture role="D" code="199406" libelle-court="TRANSITAIRE TG" libelle-long="TRANSITAIRE TOGOLAIS" ifu="TG2011171101"/>
+                    </facture>
+                    
+                    <!-- Facture 4 : DOUANES TOGOLAISES (Montant important) -->
+                    <facture action="ADD" sic="FCT00305725" sic-bfu="DFU00053627" ref="TG121-26-C154995" ver="0" statut="E" horo-emission="06/10/2026 10:31" horo-statut="06/10/2026 10:31" montant-ht="5519020" montant-tva="0" montant-ttc="5519020" montant-regle="0" montant-du="5519020" devise="XOF" devise-lib="FRANC CFA" auteur-commentaires="INTERFACE SYDONIA UTILISATEUR" commentaires="EMISSION AUTO" emetteur="DOUANE" emetteur-lib="DOUANES TOGOLAISES" payeur="199406" payeur-lib="TRANSITAIRE TOGOLAIS" type-paiement="IMM">
+                        <ligne-facture sic="LBF00160891" montant-ht="5519020" montant-ttc="5519020" montant-tva="0" type="LIQ" type-lib="LIQUIDATION DOUANE" montant-unitaire="1" quantite="0"/>
+                        <tiers-facture role="E" code="DOUANE" libelle-court="DOUANE TOGOLAISE" libelle-long="DOUANES TOGOLAISES"/>
+                        <tiers-facture role="D" code="199406" libelle-court="TRANSITAIRE TG" libelle-long="TRANSITAIRE TOGOLAIS" ifu="TG2011171101"/>
+                    </facture>
+
+                </bfu>
+            </Notification>
+        </Messages>
+    </MessageSet>
+</Interchanges>
