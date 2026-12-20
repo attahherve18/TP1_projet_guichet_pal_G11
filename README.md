@@ -18,6 +18,7 @@ TP1_projet_guichet_pal_G11/
 ├── importer.py           # Gestion de l'importation
 ├── tp1_main.py           # Programme principal
 ├── DFU.xml               # Fichier source xml
+├── erreurs.log           # Fichier log qui contient les erreurs renvoyer par le programme
 └── README.md
 
 ## Comment lancer le projet ?
