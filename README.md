@@ -40,5 +40,5 @@ python tp1_import_local.py
 ATTAH Hervé : Programme principal - Chef de groupe
 FIOKOUNA Eyram : Parsing XML - Classe DFUParser
 HADEN Fabrice : Modèles - Classes Facture et Paiement
-TCHAKOROM ATCHA Zyad : Importation - Classe Importer
+TCHAKOROM ATCHA Ziade : Importation - Classe Importer
 WOUWORGOU Gregoire : Base de données - Classe Database
