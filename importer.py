@@ -1,20 +1,31 @@
 class Importer:
+    from parser import DFUParser
+    from db import Database
+    #definition du constructeur par defaut de la classe Importer
     def __init__(self, parser: DFUParser, db: Database):
-
-        # 2 paramètres (objets), renvoie rien
+        #importation des deux classes parser et db
 
         self.parser = parser
         self.db = db
 
+    #definition de lancer_importation qui permettra d'inserer les information dans laa base de donnée et renvoie le nombre de ligne inserer
+
     def lancer_importation(self) -> int:
-        # 1. appelle parser.extraire_donnees()
 
-        tuplerecup=self.parser.extraire_donnees()
+        tupleliste = self.parser.extraire_donnees()
 
-        # 2. appelle db.executer_requete() pour chaque facture
+        nb_ligne=0
 
-        self.db.executer_requete('insert',tuplerecup)
+        for tupleuniq in tupleliste:
 
-        # 0 paramètre, renvoie 1 nombre (int) = nombre de lignes importées
+            insert='insert into factures_dfu  VALUES (?)'
 
-        return len(tuplerecup)
+            self.db.executer_requete(insert,tupleuniq)
+
+        #pour compter le nombre de lignes injecter dans la bd nous verifirons d'abord si la requete a marcher puis nous compterons les reussites
+
+            if self.db.executer_requete!=0:
+
+                nb_ligne +=1
+
+        return nb_ligne
